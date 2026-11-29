@@ -16,6 +16,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm3q/proprietary/odm/firmware/evass.mbn:$(TARGET_COPY_OUT_ODM)/firmware/evass.mbn \
     vendor/samsung/dm3q/proprietary/odm/firmware/evass.mdt:$(TARGET_COPY_OUT_ODM)/firmware/evass.mdt \
     vendor/samsung/dm3q/proprietary/odm/firmware/vpu30_4v.mbn:$(TARGET_COPY_OUT_ODM)/firmware/vpu30_4v.mbn \
+    vendor/samsung/dm3q/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
     vendor/samsung/dm3q/proprietary/vendor/etc/acdbdata/kalama_mtp/acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/acdb_cal.acdb \
     vendor/samsung/dm3q/proprietary/vendor/etc/acdbdata/kalama_mtp/workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/workspaceFileXml.qwsp \
     vendor/samsung/dm3q/proprietary/vendor/etc/audio_effects_haptic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_haptic.xml \
@@ -133,6 +134,16 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm3q/proprietary/vendor/firmware/mfc/mfc_fw_flash.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc/mfc_fw_flash.bin \
     vendor/samsung/dm3q/proprietary/vendor/firmware/mfc/mfc_fw_flash_cps4038.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc/mfc_fw_flash_cps4038.bin \
     vendor/samsung/dm3q/proprietary/vendor/firmware/ois_mcu_stm32g_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ois_mcu_stm32g_fw.bin \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.b20 \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.mbn \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.mdt \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/a740_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.b02 \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/a740_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.mbn \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/a740_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.mdt \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.b19 \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.mbn \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.mdt \
+    vendor/samsung/dm3q/proprietary/vendor/firmware/sku/kor/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/vpu30_4v.mbn \
     vendor/samsung/dm3q/proprietary/vendor/firmware/tsp_stm/fts2ba61y_dm3q.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_stm/fts2ba61y_dm3q.bin \
     vendor/samsung/dm3q/proprietary/vendor/firmware/vl53l8.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vl53l8.bin \
     vendor/samsung/dm3q/proprietary/vendor/firmware/vpu20_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_4v.mbn \
@@ -164,7 +175,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm3q/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf
 
 PRODUCT_PACKAGES += \
-    btaudio_offload_if \
     com.samsung.ois.mcu_stm32g \
     com.samsung.sensor.hi1337 \
     com.samsung.sensor.hi847 \
@@ -285,7 +295,6 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.policy.mfl \
     com.qualcomm.mcx.policy.xr \
     com.qualcomm.qti.mcx.usecase.extension \
-    android.hardware.bluetooth.audio-impl-qti \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@1.1-impl-qti \
     camera.qcom \
@@ -307,9 +316,6 @@ PRODUCT_PACKAGES += \
     lib_SamsungRec_08020 \
     lib_SoundAlive_play_plus_ver800 \
     lib_lvacfs \
-    libbluetooth_audio_session_aidl_qti \
-    libbluetooth_audio_session_qti \
-    libbluetooth_audio_session_qti_2_1 \
     libbt-hidlclient \
     libbtnv \
     libcamerapostproc \
@@ -326,7 +332,6 @@ PRODUCT_PACKAGES += \
     libqc2audio_hwaudiocodec \
     libqfp_sensortest \
     librecordalive \
-    libsehbluetooth_audio_session_aidl \
     libsfp_sensor \
     libsfp_teegw \
     libsoc_helper \
@@ -336,18 +341,13 @@ PRODUCT_PACKAGES += \
     sensors.grip \
     sensors.ssc \
     libaudiosaplus_sec \
-    libswdap \
-    libswspatializer \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.bttpi-V2-ndk \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.samsung.hardware.bluetooth.a2dpsink@1.0 \
-    vendor.samsung.hardware.bluetooth.audio-V1-ndk \
-    vendor.samsung.hardware.bluetooth.audio-impl \
     vendor.samsung.hardware.bluetooth@2.0 \
     bttpi-saidl.xml \
     factory.ssc \
     android.hardware.bluetooth@1.1-service-qti \
-    vendor.samsung.hardware.thermal@1.0-service \
     qms
